@@ -8,7 +8,7 @@ Languru is a cutting-edge web application that brings together the best of langu
 # Team members
 <img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" width="300" height="400">
 
-tp89638n@pace.edu
+Thanh Pham (tp89638n@pace.edu)
 
 # Project Design
 The platform is composed of a frontend and a backend.The frontend of Languru implements HTML, CSS, and Javascript. For the backend of the project we will use Python and we use MySQL for the database.
