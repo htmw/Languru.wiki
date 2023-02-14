@@ -44,10 +44,13 @@ The platform is composed of a frontend and a backend.The frontend of Languru imp
 
 # CS691 Deliverables
 ## Presentations (Sprint Review)
-### Sprint 1
+
 ## Sprint Burndown Charts and Completed Tasks
-## Team working agreement
+### Sprint 1
 ### Sprint 2
 ### Sprint 3
 ### Sprint 4
 ### Sprint 5
+## Team working agreement
+# Additional Project Artifacts
+## Product Personas
