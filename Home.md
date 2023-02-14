@@ -6,9 +6,13 @@
 # Project Description
 Languru is a cutting-edge web application that brings together the best of language and guru to help English learners improve their pronunciation and fluency. Using advanced voice recognition technology, Languru is able to break down the sound of a word and provide users with real-time feedback on their pronunciation accuracy. Whether users are a beginner or an advanced learner, Languru has the tools to help learners reach their language goals. With its user-friendly interface and sophisticated voice recognition capabilities, Languru is the perfect solution for anyone looking to improve their English speaking skills. From voice recording to sound breakdown and pronunciation feedback, Languru has everything people need to achieve their goals and become an expert English speaker. With machine learning algorithms, the accuracy of Languru's feedback is continually improved, making it the ultimate tool for anyone looking to master their English pronunciation and fluency.
 # Team members
-<img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" width="300" height="400">
+<img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" width="200" height="300">
 
 Thanh Pham (tp89638n@pace.edu)
+
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="200" height="300">
+
+Noel Sam Routhu (nr66642n@pace.edu)
 
 # Project Design
 The platform is composed of a frontend and a backend.The frontend of Languru implements HTML, CSS, and Javascript. For the backend of the project we will use Python and we use MySQL for the database.
