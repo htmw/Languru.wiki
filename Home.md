@@ -27,6 +27,8 @@ The platform is composed of a frontend and a backend.The frontend of Languru imp
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" width="100" height="100">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="100" height="100">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" width="100" height="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" width="100" height="100">
+    
 
 ### Databases
 
@@ -44,7 +46,7 @@ The platform is composed of a frontend and a backend.The frontend of Languru imp
 
 # CS691 Deliverables
 ## Presentations (Sprint Review)
-
+1. 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
 ### Sprint 2
