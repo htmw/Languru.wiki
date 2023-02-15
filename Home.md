@@ -10,6 +10,18 @@
 
 # Team members
 
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" width="250"><br />Thanh Pham - Developer (<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="205" height="350"><br />Musa Nishat - Developer (<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="205" height="350"><br />Indeevara Tadikonda- Developer (<a href="it49412n@pace.edu">it49412n@pace.edu</a>)</td>
+  </tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="205" height="350"><br />Hariharammurthy Krishnamoorthy - Quality Analyst And Tester, Project Manager (<a href="mailto:hk97281n@pace.edu">hk97281n@pace.edu</a>)</td>
+  </tr>
+<td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="205 height"350”  class="center"><br />Noel Sam Routhu - Database Administrator (<a href="mailto:nr66642n@pace.edu">nr66642n@pace.edu</a>)</td>
+  </tr>
+
+
 ***
 
 # Project Design
@@ -44,7 +56,9 @@ The platform is composed of a frontend and a backend.The frontend of **Languru**
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original-wordmark.svg" width="100" height="100">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original-wordmark.svg" width="100" height="100">
       
-                
+ 
+
+                   
 ***
 
 # CS691 Deliverables
