@@ -20,7 +20,9 @@
   </tr>
 <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="205 height"350”  class="center"><br />Noel Sam Routhu - Database Administrator (<a href="mailto:nr66642n@pace.edu">nr66642n@pace.edu</a>)</td>
   </tr>
-
+ </tr>
+</tbody>
+</table>
 
 ***
 
@@ -56,9 +58,7 @@ The platform is composed of a frontend and a backend.The frontend of **Languru**
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original-wordmark.svg" width="100" height="100">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original-wordmark.svg" width="100" height="100">
       
- 
-
-                   
+                
 ***
 
 # CS691 Deliverables
@@ -73,3 +73,4 @@ The platform is composed of a frontend and a backend.The frontend of **Languru**
 ## Team working agreement
 # Additional Project Artifacts
 ## Product Personas
+
