@@ -15,7 +15,7 @@
   <tbody>
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" height="300" width="225"><br>Thanh Pham - Developer,<br> Project Manager(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" height="300" width="225"><br>Thanh Pham - Developer,<br> Project Manager <br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" height="300" width="225"><br>Musa Nishat - Developer<br>(<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
     <td align="center" valign="center">
