@@ -10,18 +10,27 @@
 
 # Team members
 
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+
+<table align="center" role="table">
+  <tbody>
+<tr>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" height="300" width="225"><br>Thanh Pham - Developer,<br> Project Manager(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" height="300" width="225"><br>Musa Nishat - Developer<br>(<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" height="300" width="225"><br>Hariharammurthy Krishnamoorthy - <br>Quality Analyst And Tester<br>(<a href="mailto:hk97281n@pace.edu">hk97281n@pace.edu</a>)</td>
+  </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" width="300" height="400"><br />Thanh Pham - Developer (<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="300" height="400"><br />Musa Nishat - Developer (<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="300" height="400"><br />Indeevara Tadikonda- Developer (<a href="it49412n@pace.edu">it49412n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" height="300" width="225"><br>Indeevara Tadikonda- Developer<br>(<a href="mailto:it49412n@pace.edu">it49412n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" height="300" width="225"><br>Noel Sam Routhu - Database Administrator <br>(<a href="mailto:nr66642n@pace.edu">nr66642n@pace.edu</a>)</td>
   </tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="300" height="400"><br />Hariharammurthy Krishnamoorthy - Quality Analyst And Tester, Project Manager (<a href="mailto:hk97281n@pace.edu">hk97281n@pace.edu</a>)</td>
-  </tr>
-<td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="300" height="400”class="center"><br />Noel Sam Routhu - Database Administrator (<a href="mailto:nr66642n@pace.edu">nr66642n@pace.edu</a>)</td>
- </tr>
 </tbody>
 </table>
+
+
 
 ***
 
