@@ -92,6 +92,8 @@ The platform is composed of a frontend and a backend.The frontend of **Languru**
 ## Additional Project Artifacts
 
 ### Product Personas
+![1](https://user-images.githubusercontent.com/60755243/219217224-ad4470b6-3e87-4485-8a43-ec56d17ccdaf.jpg)
+![2](https://user-images.githubusercontent.com/60755243/219217229-0c527ffe-853e-4d0a-a47a-01ce0e1cba46.jpg)
+![3](https://user-images.githubusercontent.com/60755243/219217232-b275bc98-69af-4132-8e23-3d1aa5ebc00c.jpg)
 
-[Personas.pdf](https://github.com/htmw/Languru/files/10750303/Personas.pdf)
 
