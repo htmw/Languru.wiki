@@ -5,16 +5,27 @@
  </p>
 
 # Project Description
-Languru is a cutting-edge web application that brings together the best of language and guru to help English learners improve their pronunciation and fluency. Using advanced voice recognition technology, Languru is able to break down the sound of a word and provide users with real-time feedback on their pronunciation accuracy. Whether users are a beginner or an advanced learner, Languru has the tools to help learners reach their language goals. With its user-friendly interface and sophisticated voice recognition capabilities, Languru is the perfect solution for anyone looking to improve their English speaking skills. From voice recording to sound breakdown and pronunciation feedback, Languru has everything people need to achieve their goals and become an expert English speaker. With machine learning algorithms, the accuracy of Languru's feedback is continually improved, making it the ultimate tool for anyone looking to master their English pronunciation and fluency.
+**Languru** is a cutting-edge web application that brings together the best of language and guru to help English learners improve their pronunciation and fluency. Using advanced voice recognition technology, **Languru** is able to break down the sound of a word and provide users with real-time feedback on their pronunciation accuracy. Whether users are a beginner or an advanced learner, **Languru** has the tools to help learners reach their language goals. With its user-friendly interface and sophisticated voice recognition capabilities, **Languru** is the perfect solution for anyone looking to improve their English speaking skills. From voice recording to sound breakdown and pronunciation feedback, Languru has everything people need to achieve their goals and become an expert English speaker. With machine learning algorithms, the accuracy of **Languru**'s feedback is continually improved, making it the ultimate tool for anyone looking to master their English pronunciation and fluency.
 ***
 
 # Team members
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" width="250"><br />Thanh Pham - Developer (<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="205" height="350"><br />Musa Nishat - Developer (<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="205" height="350"><br />Indeevara Tadikonda- Developer (<a href="it49412n@pace.edu">it49412n@pace.edu</a>)</td>
+  </tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="205" height="350"><br />Hariharammurthy Krishnamoorthy - Quality Analyst And Tester, Project Manager (<a href="mailto:hk97281n@pace.edu">hk97281n@pace.edu</a>)</td>
+  </tr>
+<td align="center" valign="center"><img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" width="205 height"350”  class="center"><br />Noel Sam Routhu - Database Administrator (<a href="mailto:nr66642n@pace.edu">nr66642n@pace.edu</a>)</td>
+  </tr>
 
 
 ***
 
 # Project Design
-The platform is composed of a frontend and a backend.The frontend of Languru implements HTML, CSS, and Javascript. For the backend of the project we will use Python and we use MySQL for the database.
+The platform is composed of a frontend and a backend.The frontend of **Languru** implements **HTML**, **CSS**, and **Javascript**. For the backend of the project we will use **Python** and we use **MySQL** for the database.
 
 ***
 
