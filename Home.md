@@ -72,13 +72,29 @@ The platform is composed of a frontend and a backend.The frontend of **Languru**
 # CS691 Deliverables
 ## Presentations (Sprint Review)
 
-## Sprint Burndown Charts and Completed Tasks
-### Sprint 1
-### Sprint 2
-### Sprint 3
-### Sprint 4
-### Sprint 5
-## Team working agreement
-# Additional Project Artifacts
-## Product Personas
+1. [Watch Deliverable 1 Presentation Video]() 
+<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+
+
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 1 Completed Tasks]()
+
+### Team Working Agreement
+
+[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+
+
+***
+
+
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1]()
+<br/>
+[Persona 2]()
+<br/> 
+[Persona 3]()
 
