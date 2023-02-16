@@ -96,7 +96,9 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/htmw/Languru/blob/main/documentation/Personas/1.jpg)
+[Persona 1 - Areeba](https://github.com/htmw/Languru/blob/main/documentation/Personas/1.jpg)
+[Persona 2 - Gao](https://github.com/htmw/Languru/blob/main/documentation/Personas/2.jpg)
+[Persona 3 - Daniella](https://github.com/htmw/Languru/blob/main/documentation/Personas/3.jpg)
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Personas/1.jpg" width="960" height="490"/>
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Personas/2.jpg" width="960" height="490"/>
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Personas/3.jpg" width="960" height="490"/>
