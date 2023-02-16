@@ -35,7 +35,11 @@
 ***
 
 # Project Design
-The platform is composed of a frontend and a backend.The frontend of **Languru** implements **HTML**, **CSS**, and **Javascript**. For the backend of the project we will use **Python** and we use **MySQL** for the database.
+The platform is composed of a frontend, a backend and a Machine Learning model. 
+* The web stack of **Languru** implements **Next.js** and **Amazon AWS** for database. 
+* For the Machine Learning model, we will use **Python's Sklean library** as well as building on existing frameworks and technologies: 
+> * **<a href="https://pypi.org/project/SpeechRecognition/#description">Python's Speech Recognition Library</a>**
+> * **<a href="https://aws.amazon.com/transcribe">Amazon AWS Transcribe</a>**
 
 ***
 
@@ -92,10 +96,8 @@ The platform is composed of a frontend and a backend.The frontend of **Languru**
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
-<br/>
-[Persona 2]()
-<br/> 
-[Persona 3]()
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Personas/1.jpg" width="960" height="490"/>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Personas/2.jpg" width="960" height="490"/>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Personas/3.jpg" width="960" height="490"/>
 
 
