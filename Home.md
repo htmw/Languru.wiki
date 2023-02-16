@@ -102,11 +102,6 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ## Retrospective
 
-<ul>
-<li> One of the team strengths of this project was the team’s ability to communicate effectively. The team held regular meetings to discuss progress and plan future actions. </li>
-<li> The Languru team had a shared vision and goals for the project, which helped to keep everyone aligned and motivated. This allowed the team to work towards a common objective and maintain focus on the project's end goal </li>
-<li> The Team adopted an Agile Methodology, which enabled them to work in sprints, prioritize tasks and adapt to changes quickly. This approach allowed the team to be flexible and responsive, resulting in a more efficient and effective development process </li>
-</ul>
-
+[sprint 1](https://github.com/htmw/Languru/blob/main/documentation/untitleddocument.png)
 
 
