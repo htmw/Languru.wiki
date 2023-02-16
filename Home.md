@@ -23,7 +23,7 @@
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" height="300" width="225"><br>Indeevara Tadikonda- Developer<br>(<a href="mailto:it49412n@pace.edu">it49412n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Indeevara.jpeg" height="300" width="225"><br>Indeevara Tadikonda- Developer<br>(<a href="mailto:it49412n@pace.edu">it49412n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Noel%20photo.jpeg" height="300" width="225"><br>Noel Sam Routhu - Database Administrator <br>(<a href="mailto:nr66642n@pace.edu">nr66642n@pace.edu</a>)</td>
   </tr>
