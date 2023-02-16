@@ -83,7 +83,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/Languru/blob/main/documentation/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
 
 
 ***
