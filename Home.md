@@ -19,7 +19,7 @@ _**Languru**_ is a cutting-edge web application that brings together the best of
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/NishatMusa.jpeg" height="300" width="225"><br>Musa Nishat - Developer<br>(<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/IMG_4126.JPG" height="300" width="225"]<br>Hariharammurthy Krishnamoorthy - <br>Quality Analyst And Tester<br>(<a href="mailto:hk97281n@pace.edu">hk97281n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/IMG_4126.JPG" height="300" width="225"><br>Hariharammurthy Krishnamoorthy - <br>Quality Analyst And Tester<br>(<a href="mailto:hk97281n@pace.edu">hk97281n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center">
