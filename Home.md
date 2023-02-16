@@ -99,7 +99,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />
 
 
-## Retrospective
+### Retrospective
 
 <ul>
 <li> One of the team strengths of this project was the team’s ability to communicate effectively. The team held regular meetings to discuss progress and plan future actions. </li>
