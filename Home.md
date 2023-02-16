@@ -72,8 +72,8 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 ## Presentations (Sprint Review)
 
 1. [Watch Deliverable 1 Presentation Video]() 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/CS%20691%20-%20Radiants%20Deliverable%201.pdf)
+<br />1b. <a id="raw-url" href="">[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/Languru/blob/main/documentation/CS%20691%20-%20Radiants%20Deliverable%201.pptx)</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks
