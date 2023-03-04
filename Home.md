@@ -17,7 +17,7 @@ _**Languru**_ is a cutting-edge mobile application that brings together the best
   <tbody>
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" height="300" width="225"><br>Thanh Pham - Developer,<br> Project Manager <br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" height="300" width="225"><br>Thanh Pham - Developer,<br> Scrum Master <br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/NishatMusa.jpeg" height="300" width="225"><br>Musa Nishat - Developer<br>(<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
     <td align="center" valign="center">
