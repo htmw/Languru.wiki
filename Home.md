@@ -5,7 +5,7 @@
  </p>
 
 # Project Description
-_**Languru**_ is a cutting-edge web application that brings together the best of language and guru to help English learners improve their pronunciation and fluency. Using advanced voice recognition technology, _**Languru**_ is able to break down the sound of a word and provide users with real-time feedback on their pronunciation accuracy. Whether users are a beginner or an advanced learner, _**Languru**_ has the tools to help learners reach their language goals. With its user-friendly interface and sophisticated voice recognition capabilities, _**Languru**_ is the perfect solution for anyone looking to improve their English speaking skills. From voice recording to sound breakdown and pronunciation feedback, _**Languru**_ has everything people need to achieve their goals and become an expert English speaker. With machine learning algorithms, the accuracy of _**Languru**_'s feedback is continually improved, making it the ultimate tool for anyone looking to master their English pronunciation and fluency.
+_**Languru**_ is a cutting-edge mobile application that brings together the best of language and guru to help English learners improve their pronunciation and fluency. Using advanced voice recognition technology, _**Languru**_ is able to break down the sound of a word and provide users with real-time feedback on their pronunciation accuracy. Whether users are a beginner or an advanced learner, _**Languru**_ has the tools to help learners reach their language goals. With its user-friendly interface and sophisticated voice recognition capabilities, _**Languru**_ is the perfect solution for anyone looking to improve their English speaking skills. From voice recording to sound breakdown and pronunciation feedback, _**Languru**_ has everything people need to achieve their goals and become an expert English speaker. With machine learning algorithms, the accuracy of _**Languru**_'s feedback is continually improved, making it the ultimate tool for anyone looking to master their English pronunciation and fluency.
 ***
 
 # Team members
@@ -75,17 +75,22 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/CS%20691%20-%20Radiants%20Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="">[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/Languru/blob/main/documentation/CS%20691%20-%20Radiants%20Deliverable%201.pptx)</a>
 
-
+2. [Watch Deliverable 2 Presentation Video]() 
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo 1]()
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Sprint%201%20tasks.png)
-
+2. [Sprint 2 Burndown Chart and Completed Tasks]()
 
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/Languru/blob/main/documentation/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="">[Download Team Working Agreement as Word Document](https://github.com/htmw/Languru/blob/main/documentation/Team%20Working%20Agreement.word.pages)</a>
 
-
+***
+### Architecture Diagram
+[Conceptual Architecture Diagram]()| [Sequence Diagram]()
 ***
 
 
@@ -100,8 +105,18 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />
 
 
-## Retrospective
+### Retrospective
 
 [sprint 1](https://github.com/htmw/Languru/blob/main/documentation/retrospective.pdf)
 
+
+### User Stories
+
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
+### Acceptance Criteria
+[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+
+### Application Test Cases
+[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
 
