@@ -17,7 +17,7 @@ _**Languru**_ is a cutting-edge mobile application that brings together the best
   <tbody>
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" height="300" width="225"><br>Thanh Pham - Developer,<br> Scrum Master <br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" height="300" width="225"><br>Thanh Pham - Developer,<br> Scrum Master,  <br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/NishatMusa.jpeg" height="300" width="225"><br>Musa Nishat - Developer<br>(<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
     <td align="center" valign="center">
@@ -50,7 +50,9 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 ### Coding languges
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" width="100" height="100">
+<br>Python<br>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="100" height="100">
+<br>Javascript<br>
 
 ### Databases
 
@@ -114,11 +116,11 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20User%20stories.xlsx%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20User%20stories.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
 [View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20Test%20case.xlsx%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20Test%20case.xlsx">Download Test Cases as Excel Workbook</a>
 
