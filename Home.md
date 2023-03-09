@@ -82,7 +82,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()  | 
  [Download Deliverable 2 Presentation MP4 ]()
 <br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 1](https://www.youtube.com/channel/UC2jA6xwsJDeJtmjhptHsBcg)
+<br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=pLkykMXy1AA&t=42s)
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Sprint%201%20tasks.png)
