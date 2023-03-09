@@ -49,10 +49,10 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ### Coding languges
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" width="100" height="100">
-<br>Python<br>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" title="Python" width="100" height="100">
+
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="100" height="100">
-<br>Javascript<br>
+
 
 ### Databases
 
@@ -61,7 +61,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ### Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="100" height="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="100" height="100"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="100" height="100">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" width="100" height="100">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain-wordmark.svg" width="100" height="100"> 
@@ -119,7 +119,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/Languru/blob/main/documentation/user%20stories.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/User%20stories%20Og.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
-[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20User%20stories%20and%20Acceptance%20Criteria.xlsx%20-%20Sheet1.pdf) | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
 [View Test Cases PDF](https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20Test%20case.xlsx%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20Test%20case.xlsx">Download Test Cases as Excel Workbook</a>
