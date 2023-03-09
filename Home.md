@@ -111,8 +111,8 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ### Retrospective
 
-[Sprint 1 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/retrospective.pdf)
-[Sprint 2 Retrospective]()
+1. <a>[Sprint 1 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/retrospective.pdf)</a>
+2. <a>[Sprint 2 Retrospective]()<a/>
 
 
 ### User Stories
