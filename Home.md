@@ -51,8 +51,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" title="Python" width="100" height="100">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="100" height="100">
-
+<a href="https://www.javascript.com/" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/javascript.jpg" height="100" width="100"></a><br>JavaScript<br>
 
 ### Databases
 
@@ -75,18 +74,19 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 # CS691 Deliverables
 ## Presentations (Sprint Review)
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=iA30ibegxXg) 
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=iA30ibegxXg) | [Download Deliverable 1 Presentation MP4 ]()
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/CS%20691%20-%20Radiants%20Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="">[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/Languru/blob/main/documentation/CS%20691%20-%20Radiants%20Deliverable%201.pptx)</a>
 
 2. [Watch Deliverable 2 Presentation Video]() 
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()  | 
+ [Download Deliverable 2 Presentation MP4 ]()
 <br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1]()
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Sprint%201%20tasks.png)
-2. [Sprint 2 Burndown Chart and Completed Tasks]()
+2. [Sprint 2 Burn down Chart and Completed Tasks]()
 
 ### Team Working Agreement
 
@@ -111,7 +111,8 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ### Retrospective
 
-[Sprint 1](https://github.com/htmw/Languru/blob/main/documentation/retrospective.pdf)
+[Sprint 1 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/retrospective.pdf)
+[Sprint 2 Retrospective]()
 
 
 ### User Stories
