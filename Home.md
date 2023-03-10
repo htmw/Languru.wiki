@@ -79,9 +79,9 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />1b. <a id="raw-url" href="">[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Presentation/CS%20691%20-%20Radiants%20Deliverable%201.pptx)</a>
 
 2. [Watch Deliverable 2 Presentation Video]() 
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()  | 
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/CS%20691%20-%20Radiants%20Deliverable%202.pdf)  | 
  [Download Deliverable 2 Presentation MP4 ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/Deliverable%202.mp4)
-<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/CS%20691%20-%20Radiants%20Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=pLkykMXy1AA&t=42s)
 ### Sprint Burndown Charts and Completed Tasks
 
