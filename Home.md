@@ -7,7 +7,7 @@
 # Project Description
 _**Languru**_ is a cutting-edge mobile application that brings together the best of language and guru to help English learners improve their pronunciation and fluency. Using advanced voice recognition technology, _**Languru**_ is able to break down the sound of a word and provide users with real-time feedback on their pronunciation accuracy. Whether users are a beginner or an advanced learner, _**Languru**_ has the tools to help learners reach their language goals. With its user-friendly interface and sophisticated voice recognition capabilities, _**Languru**_ is the perfect solution for anyone looking to improve their English speaking skills. From voice recording to sound breakdown and pronunciation feedback, _**Languru**_ has everything people need to achieve their goals and become an expert English speaker. With machine learning algorithms, the accuracy of _**Languru**_'s feedback is continually improved, making it the ultimate tool for anyone looking to master their English pronunciation and fluency.
 
-[View Project Description as PDF](https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20Project%20Description.docx">Download Project Description as Word Document</a>
+[View Project Description as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Languru%20-%20Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20Project%20Description.docx">Download Project Description as Word Document</a>
 ***
 
 # Team members
