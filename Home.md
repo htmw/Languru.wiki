@@ -120,7 +120,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/user%20stories.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/User%20stories%20Og.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
-[View Acceptance Criteria as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Languru%20-%20User%20stories%20and%20Acceptance%20Criteria.xlsx%20-%20Sheet1.pdf) | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Languru%20-%20User%20stories%20and%20Acceptance%20Criteria.xlsx%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Languru%20-%20User%20stories%20and%20Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
 [View Test Cases PDF](https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20Test%20case.xlsx%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Languru%20-%20Test%20case.xlsx">Download Test Cases as Excel Workbook</a>
