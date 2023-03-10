@@ -95,7 +95,8 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ***
 ### Architecture Diagram
-[Conceptual Architecture Diagram]()| [Sequence Diagram]()
+[Conceptual Architecture Diagram](https://github.com/htmw/Languru/blob/main/documentation/Images/Conceptual%20Arch%20Diagram.jpeg)
+| [Sequence Diagram]()
 ***
 
 
