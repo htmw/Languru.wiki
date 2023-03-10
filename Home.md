@@ -1,7 +1,7 @@
 # Languru - Pace University Capstone Project
 ***
 <p align="center">
- <img width="250" height="250" src="https://github.com/htmw/Languru/blob/main/documentation/Images/Logo.png">
+ <img width="250" height="250" src="https://github.com/htmw/Languru/blob/main/documentation/Logo.png">
  </p>
 
 # Project Description
@@ -19,7 +19,7 @@ _**Languru**_ is a cutting-edge mobile application that brings together the best
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/ThanhPham.jpg" height="300" width="225"><br>Thanh Pham - Developer,<br> Scrum Master,  <br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/NishatMusa.jpeg" height="300" width="225"><br>Musa Nishat - Developer<br>(<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/NishatMusa.jpeg" height="300" width="225"><br>Musa Nishat - Developer<br>(<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Images/IMG_4126.JPG" height="300" width="225"><br>Hariharammurthy Krishnamoorthy - <br>Quality Analyst And Tester<br>(<a href="mailto:hk97281n@pace.edu">hk97281n@pace.edu</a>)</td>
   </tr>
