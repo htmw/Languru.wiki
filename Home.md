@@ -71,6 +71,16 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
                 
 ***
 
+## Languru Final Application Artifacts
+
+
+### Application Manuals
+
+#### Project Name Technical Paper
+
+[View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
+
+***
 # CS691 Deliverables
 ## Presentations (Sprint Review)
 
@@ -83,6 +93,16 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
  [Download Deliverable 2 Presentation MP4 ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/Deliverable%202.mp4)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/CS%20691%20-%20Radiants%20Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=pLkykMXy1AA&t=42s)
+
+3. [Watch Deliverable 3 Presentation Video]() 
+<br />3a. [View Deliverable 3 Presentation Slides as PDF]()
+<br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />3c. [View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
+<br />3d. [Watch Demo 2]()
+
+
+
+
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Sprint%201%20tasks.png)
@@ -96,7 +116,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 ***
 ### Architecture Diagram
 [Conceptual Architecture Diagram](https://github.com/htmw/Languru/blob/main/documentation/Images/Conceptual%20Arch%20Diagram.jpeg)
-| [Sequence Diagram](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/sequence.pdf)
+| [Sequence Diagram](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/sequence.pdf)| [Class Diagram (UML Diagram))]()
 ***
 
 
