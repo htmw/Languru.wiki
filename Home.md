@@ -76,7 +76,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ### Application Manuals
 
-#### Project Name Technical Paper
+#### Languru Technical Paper
 
 [View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
 
