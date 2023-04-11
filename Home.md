@@ -106,8 +106,8 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Sprint%201%20tasks.png)
-2. [Sprint 2 Burn down Chart and Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Images/Sprint%202%20Burndown.jpeg)
-
+2. [Sprint 2 Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Images/Sprint%202%20Burndown.jpeg)
+3. [Sprint 3 Burn down Chart and Completed Tasks]()
 
 ### Team Working Agreement
 
@@ -133,6 +133,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 1. <a>[Sprint 1 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/retrospective.pdf)</a>
 2. <a>[Sprint 2 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/_retro%202.pdf)<a/>
+3. <a>[Sprint 3 Retrospective]()<a/>
 
 
 ### User Stories
