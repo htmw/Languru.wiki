@@ -49,7 +49,6 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ### Coding languges
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" title="Python" width="100" height="100">
 
 <a href="https://www.javascript.com/" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/javascript.jpg" height="100" width="100"></a><br>JavaScript<br>
 
