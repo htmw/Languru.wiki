@@ -97,7 +97,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
-<br />3d. [Watch Demo 2]()
+<br />3d. [Watch Demo 2](https://www.youtube.com/watch?v=VeOku-9Z5bk)
 
 
 
