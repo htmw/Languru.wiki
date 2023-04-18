@@ -98,6 +98,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />3b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS%20691%20-%20Radiants%20Deliverable%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.docx">Download Technical Paper as Word Document</a>
 <br />3d. [Watch Demo 2](https://youtu.be/NX_4Ecvlbd4)
+<br />3e. [Source code](https://github.com/htmw/Languru)
 
 
 
