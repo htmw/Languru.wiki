@@ -93,7 +93,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />2b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/CS%20691%20-%20Radiants%20Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=pLkykMXy1AA&t=42s)
 
-3. [Watch Deliverable 3 Presentation Video](https://youtu.be/3hz-H1fGgqk) | [Download Deliverable 3 Presentation MP4 ]()
+3. [Watch Deliverable 3 Presentation Video](https://youtu.be/3hz-H1fGgqk) | [Download Deliverable 3 Presentation MP4 ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/Deliverable3-2.mp4)
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS%20691%20-%20Radiants%20Deliverable%203.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS%20691%20-%20Radiants%20Deliverable%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.docx">Download Technical Paper as Word Document</a>
