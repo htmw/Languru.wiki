@@ -77,7 +77,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 #### Languru Technical Paper
 
-[View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.docx">Download Technical Paper as Word Document</a>
 
 ***
 # CS691 Deliverables
