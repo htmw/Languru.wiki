@@ -79,9 +79,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 [View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
 
-#### API Documentation
-
-[View API Documentation]() | [View API Documentation as PDF]() | <a id="raw-url" href="">Download API Documentation as Word Document</a>
+[View User Manual]() | [View User Manual as PDF]() | <a id="raw-url" href="">Download User Manual as Word Document</a>
 
 #### Languru Technical Paper
 
@@ -148,6 +146,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 1. <a>[Sprint 1 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/retrospective.pdf)</a>
 2. <a>[Sprint 2 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/_retro%202.pdf)<a/>
 3. <a>[Sprint 3 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/Retrospective%20Deliverable%203.png)<a/>
+4. <a>[Sprint 4 Retrospective]()<a/>
 
 
 ### User Stories
