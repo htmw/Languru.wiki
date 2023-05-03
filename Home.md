@@ -77,7 +77,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 #### Deployment Manual
 
-[View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
+[View Deployment Manual](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20-%20Deployment%20Manual.pdf) | [View Deployment Manual as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20-%20Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20-%20Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
 
 #### User Manual
 [View User Manual]() | [View User Manual as PDF]() | <a id="raw-url" href="">Download User Manual as Word Document</a>
