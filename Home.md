@@ -80,7 +80,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 [View Deployment Manual](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20-%20Deployment%20Manual.pdf) | [View Deployment Manual as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20-%20Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20-%20Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
 
 #### User Manual
-[View User Manual]() | [View User Manual as PDF]() | <a id="raw-url" href="">Download User Manual as Word Document</a>
+[View User Manual](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20User%20Manual_Radiants.pdf) | [View User Manual as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20User%20Manual_Radiants.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20User%20Manual_Radiants.docx">Download User Manual as Word Document</a>
 
 #### Languru Technical Paper
 
@@ -108,9 +108,9 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />3e. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 4. [Watch Deliverable 4 Presentation Video](https://youtu.be/LhIfE4MSYIk) | [Download Deliverable 4 Presentation MP4 ](https://github.com/htmw/Languru/blob/main/documentation/video2030131052-2.mp4)
-<br />4a. [View Deliverable 4 Presentation Slides as PDF]()
-<br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br />4c. [Watch MVP Demo ](https://youtu.be/NhQs6XaUroM)| [Download MVP Demo MP4 ]()
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/CS%20691%20-%20Radiant%20Deliverable%204.pdf)
+<br />4b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/CS%20691%20-%20Radiant%20Deliverable%204.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br />4c. [Watch MVP Demo ](https://youtu.be/NhQs6XaUroM)| [Download MVP Demo MP4 ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20MVP%20demo.mp4)
 <br />3e. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 
