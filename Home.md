@@ -37,11 +37,7 @@ _**Languru**_ is a mobile application that brings together the best of language 
 ***
 
 # Project Design
-The platform is composed of a frontend, a backend and a Machine Learning model. 
-* The web stack of **Languru** implements **Next.js** and **Amazon AWS** for database. 
-* For the Machine Learning model, we will use **Python's Sklean library** as well as building on existing frameworks and technologies: 
-> * **<a href="https://pypi.org/project/SpeechRecognition/#description">Python's Speech Recognition Library</a>**
-> * **<a href="https://aws.amazon.com/transcribe">Amazon AWS Transcribe</a>**
+Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage and authentication, we use **_AWS S3_** and **_AWS Amplify_**. It will help enhance the app's security and easier to manage. For the front end of **Languru** is developed using **_React Native_**, a cross platform framework. This allows the app to maintain consistency and performance on both **Android** and **iOS** devices, reducing development efforts. **Languru** integrates with a **public API** for voice transcription, enabling users to practice pronunciation with real-time transcription feedback. This feature enhances the learning experience, allowing users to visualize their spoken words and improve their language skills effectively.
 
 ***
 
@@ -63,6 +59,8 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" width="100" height="100">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain-wordmark.svg" width="100" height="100"> 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original-wordmark.svg" width="100" height="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" width="100" height="100"> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" width="100" height="100"> 
 
                 
 ***
@@ -87,7 +85,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 [View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.docx">Download Technical Paper as Word Document</a>
 
 ***
-# CS691 Deliverables
+# CS691- Spring 2033 Deliverables
 ## Presentations (Sprint Review)
 
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=iA30ibegxXg) | [Download Deliverable 1 Presentation MP4 ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Presentation/Deliverable%201%20Presentation.mp4)
@@ -111,7 +109,7 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/CS%20691%20-%20Radiant%20Deliverable%204.pdf)
 <br />4b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/CS%20691%20-%20Radiant%20Deliverable%204.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br />4c. [Watch MVP Demo ](https://youtu.be/NhQs6XaUroM)| [Download MVP Demo MP4 ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20MVP%20demo.mp4)
-<br />3e. [Source code](https://github.com/htmw/Languru/tree/main/src)
+<br />4d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 
 ### Sprint Burndown Charts and Completed Tasks
@@ -122,6 +120,42 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 4. [Sprint 4 Burn down Chart](https://github.com/htmw/Languru/blob/main/documentation/Sprint%204%20Velocity.png) and [Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Sprint%204%20Burndown.png)<br>
    [Sprint Velocity History](https://github.com/htmw/Languru/blob/main/documentation/Sprint%20Velocity%20History.png) | [Sprint Velocity Ratio](https://github.com/htmw/Languru/blob/main/documentation/Sprint%20Ratio.png)
 
+### Retrospective
+
+1. <a>[Sprint 1 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/retrospective.pdf)</a>
+2. <a>[Sprint 2 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/_retro%202.pdf)<a/>
+3. <a>[Sprint 3 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/Retrospective%20Deliverable%203.png)<a/>
+4. <a>[Sprint 4 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/LanguruRETROSPECTIVE4.pdf)<a/>
+
+
+
+***
+
+# CS692 - Fall 2023 Deliverables
+
+### Presentations (Sprint Reviews)
+
+#### Sprint 5 
+5. [Watch Deliverable 5 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+<br />5a. [View Deliverable 5 Presentation Slides as PDF]()
+<br />5b. <a id="raw-url" href="">Download Deliverable 5 Presentation Slides as PowerPoint</a>
+<br />5c. [View Product Description as PDF]() | <a id="raw-url" href="">Download Product Description as Word Document</a>
+<br />5d. [Watch Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+<br />5e. [Source code](https://github.com/htmw/Languru/tree/main/src)
+
+
+
+
+### Sprint Burndown Charts and Completed Tasks 
+
+1. [Sprint 5 Burndown Chart and Completed Tasks]()
+
+
+
+
+### Retrospectives
+
+1. [Sprint 5 Retrospective]()
 
 ### Team Working Agreement
 
@@ -142,15 +176,6 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 3. <a>[Persona 3 - Daniella](https://github.com/htmw/Languru/blob/main/documentation/Personas/3.jpg)<a/>
 
 
-
-### Retrospective
-
-1. <a>[Sprint 1 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/retrospective.pdf)</a>
-2. <a>[Sprint 2 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%202/Presentation/_retro%202.pdf)<a/>
-3. <a>[Sprint 3 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/Retrospective%20Deliverable%203.png)<a/>
-4. <a>[Sprint 4 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/LanguruRETROSPECTIVE4.pdf)<a/>
-
-
 ### User Stories
 
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/user%20stories.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/User%20stories%20Og.xlsx">Download User Stories as Excel Workbook</a>
@@ -160,4 +185,4 @@ The platform is composed of a frontend, a backend and a Machine Learning model.
 
 ### Application Test Cases
 [View Test Cases PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Languru%20-%20Test%20case.xlsx%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Languru%20-%20Test%20case.xlsx">Download Test Cases as Excel Workbook</a>
-
+***
