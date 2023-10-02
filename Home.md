@@ -65,13 +65,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
                 
 ***
 
-## Languru Final Application Artifacts
-
-### Final MVP Demo
-
-[Watch Languru MVP Demo](https://youtu.be/NhQs6XaUroM)
-
-### Application Manuals
+## Languru Application Artifacts
 
 #### Deployment Manual
 
@@ -127,7 +121,8 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 3. <a>[Sprint 3 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/Retrospective%20Deliverable%203.png)<a/>
 4. <a>[Sprint 4 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/LanguruRETROSPECTIVE4.pdf)<a/>
 
-
+### MVP
+[Watch Semester 1 - Languru MVP Demo](https://youtu.be/NhQs6XaUroM)
 
 ***
 
