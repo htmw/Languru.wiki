@@ -74,6 +74,9 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 #### User Manual
 [View User Manual](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20User%20Manual_Radiants.pdf) | [View User Manual as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20User%20Manual_Radiants.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable4/Languru%20User%20Manual_Radiants.docx">Download User Manual as Word Document</a>
 
+
+#### API Documentation
+[View API Documentation](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/LanguruAPI_%20Documentation.pdf) | [View API Documentation as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/LanguruAPI_%20Documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/LanguruAPI_%20Documentation.docx">Download API Documentation as Word Document</a>
 #### Languru Technical Paper
 
 [View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.docx">Download Technical Paper as Word Document</a>
