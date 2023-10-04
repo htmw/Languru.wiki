@@ -152,7 +152,9 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 
 ### Retrospectives
 
-1. [Sprint 5 Retrospective]()
+1. [Sprint 5 Retrospective](
+![](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Languru_RetrospectiveSprint5.jpg)
+)
 
 ### Team Working Agreement
 
