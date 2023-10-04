@@ -79,7 +79,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 [View API Documentation](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/LanguruAPI_%20Documentation.pdf) | [View API Documentation as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/LanguruAPI_%20Documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/LanguruAPI_%20Documentation.docx">Download API Documentation as Word Document</a>
 #### Languru Technical Paper
 
-[View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable3/CS691%20-%20Radiant%20Team%20Technical%20paper.docx">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/CS691%20-%20Radiant%20Team%20Technical%20paper_v2.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/CS691%20-%20Radiant%20Team%20Technical%20paper_v2.docx">Download Technical Paper as Word Document</a>
 
 ***
 # CS691- Spring 2033 Deliverables
