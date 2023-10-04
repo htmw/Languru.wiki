@@ -17,7 +17,7 @@ _**Languru**_ is a mobile application that brings together the best of language 
   <tbody>
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/ThanhPham.jpg" height="300" width="225"><br>Thanh Pham - Developer,<br> Scrum Master,  <br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/ThanhPham.jpg" height="300" width="225"> <br>Kate Pham - Full Stack Developer </br><br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td></br>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Images/NishatMusa.jpeg" height="300" width="225"><br>Musa Nishat - Developer<br>(<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
     <td align="center" valign="center">
@@ -25,7 +25,7 @@ _**Languru**_ is a mobile application that brings together the best of language 
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/Indeevara.jpeg" height="300" width="225"><br>Indeevara Tadikonda- Developer<br>(<a href="mailto:it49412n@pace.edu">it49412n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/Indeevara.jpeg" height="300" width="225"><br>Indeevara Tadikonda- Developer<br><br> Scrum Master <br>(<a href="mailto:it49412n@pace.edu">it49412n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Images/NoelPortrait.jpg" height="300" width="225"><br>Noel Sam Routhu - Database Administrator <br>(<a href="mailto:nr66642n@pace.edu">nr66642n@pace.edu</a>)</td>
   </tr>
@@ -137,9 +137,8 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 5. [Watch Deliverable 5 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a>
 <br />5a. [View Deliverable 5 Presentation Slides as PDF]()
 <br />5b. <a id="raw-url" href="">Download Deliverable 5 Presentation Slides as PowerPoint</a>
-<br />5c. [View Product Description as PDF]() | <a id="raw-url" href="">Download Product Description as Word Document</a>
-<br />5d. [Watch Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
-<br />5e. [Source code](https://github.com/htmw/Languru/tree/main/src)
+<br />5c. [Watch Demo](https://www.youtube.com/watch?v=fz-J0a72T8o) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Langurudemo-Sprint5.mp4">Click here to download mp4 File</a>
+<br />5d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 
 
