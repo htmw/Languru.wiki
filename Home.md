@@ -145,7 +145,8 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 
 ### Sprint Burndown Charts and Completed Tasks 
 
-1. [Sprint 5 Burndown Chart and Completed Tasks]()
+1. [Sprint 5 Burndown Chart](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Screenshot%202023-10-04%20at%208.03.26%20PM.png) and [Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Screenshot%202023-10-04%20at%203.52.33%20PM.png)
+
 
 
 
