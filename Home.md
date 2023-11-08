@@ -140,13 +140,19 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 <br />5c. [Watch Demo](https://www.youtube.com/watch?v=fz-J0a72T8o) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Langurudemo-Sprint5.mp4">Click here to download mp4 File</a>
 <br />5d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
-
+#### Sprint 6 
+6. [Watch Deliverable 6 Presentation Video]() | <a id="raw-url" href="">[Click here to download mp4 File]()</a>
+<br />6a. [View Deliverable 6 Presentation Slides as PDF]()
+<br />6b. <a id="raw-url" href="">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+<br />6c. [Watch Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+<br />6d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 
 ### Sprint Burndown Charts and Completed Tasks 
 
 1. [Sprint 5 Burndown Chart](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Screenshot%202023-10-04%20at%208.03.26%20PM.png) and [Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Screenshot%202023-10-04%20at%203.52.33%20PM.png)
 
+2. [Sprint 6 Burndown Chart]() and [Velocity Chart ]()
 
 
 
@@ -154,6 +160,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 ### Retrospectives
 
 1. [Sprint 5 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Languru_RetrospectiveSprint5.jpg)
+2. [Sprint 6 Retrospective]()
 
 ### Team Working Agreement
 
