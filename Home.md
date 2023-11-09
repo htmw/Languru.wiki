@@ -142,8 +142,8 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 
 #### Sprint 6 
 6. [Watch Deliverable 6 Presentation Video]() | <a id="raw-url" href="">[Click here to download mp4 File]()</a>
-<br />6a. [View Deliverable 6 Presentation Slides as PDF]()
-<br />6b. <a id="raw-url" href="">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+<br />6a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/CS692_Radiant_Deliverable6.pdf)
+<br />6b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/CS692_Radiant_Deliverable6.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 <br />6c. [Watch Demo](https://www.youtube.com/watch?v=xBur1v3RxdY) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Languru_Sprint6.mp4">Click here to download mp4 File</a>
 <br />6d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
@@ -152,7 +152,8 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 
 1. [Sprint 5 Burndown Chart](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Screenshot%202023-10-04%20at%208.03.26%20PM.png) and [Completed Tasks](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Screenshot%202023-10-04%20at%203.52.33%20PM.png)
 
-2. [Sprint 6 Burndown Chart]() and [Velocity Chart ]()
+2. [Sprint 6 Burndown Chart](https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Deliverable6_VelocityChart.jpg)and [Velocity Chart ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Deliverable6_VelocityChart.jpg)
+
 
 
 
