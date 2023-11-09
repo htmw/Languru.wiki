@@ -1,7 +1,7 @@
 # Languru - Pace University Capstone Project
 ***
 <p align="center">
- <img width="250" height="250" src="https://github.com/htmw/Languru/blob/main/documentation/Images/Logo.png">
+ <img width="250" height="250" src="https://github.com/htmw/Languru/blob/main/documentation/Images/Logo_3.png">
  </p>
 
 # Project Description
