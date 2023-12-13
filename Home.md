@@ -147,6 +147,12 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 <br />6c. [Watch Demo](https://www.youtube.com/watch?v=xBur1v3RxdY) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Languru_Sprint6.mp4">Click here to download mp4 File</a>
 <br />6d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
+#### Sprint 7 
+6. [Watch Deliverable 7 Presentation Video]() | <a id="raw-url" href="">[Click here to download mp4 File]()</a>
+<br />7a. [View Deliverable 7 Presentation Slides as PDF]()
+<br />7b. <a id="raw-url" href="">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+<br />6c. [Watch Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+<br />6d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 ### Sprint Burndown Charts and Completed Tasks 
 
@@ -154,7 +160,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 
 2. [Sprint 6 Burndown Chart](https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Deliverable6_VelocityChart.jpg) and [Velocity Chart ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Deliverable6_BurndownChart-2.jpg)
 
-
+3. [Sprint 7 Burndown Chart]() and [Velocity Chart ]()
 
 
 
@@ -163,7 +169,10 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 
 1. [Sprint 5 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Languru_RetrospectiveSprint5.jpg)
 2. [Sprint 6 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Languru_Retrospective.jpg)
+3. [Sprint 7 Retrospective]()
 
+### Final MVP
+[Watch Semester 2 - Languru MVP Final Demo]()
 
 ### Team Working Agreement
 
