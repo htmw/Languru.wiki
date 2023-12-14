@@ -27,7 +27,7 @@ Receive valuable feedback on pronunciation, enhancing language proficiency with 
   <tbody>
 <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/ThanhPham.jpg" height="300" width="225"> <br>Kate Pham - Full Stack Developer </br><br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td></br>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/ThanhPham.jpg" height="300" width="225"> <br>Kate Pham - Full Stack Developer<br> Scrum Master <br> </br><br>(<a href="mailto:tp89638n@pace.edu">tp89638n@pace.edu</a>)</td></br>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Images/NishatMusa.jpeg" height="300" width="225"><br>Musa Nishat - Developer<br>(<a href="mailto:mn64635n@pace.edu">mn64635n@pace.edu</a>)</td>
     <td align="center" valign="center">
@@ -35,7 +35,7 @@ Receive valuable feedback on pronunciation, enhancing language proficiency with 
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/Indeevara.jpeg" height="300" width="225"><br>Indeevara Tadikonda- Developer<br><br> Scrum Master <br>(<a href="mailto:it49412n@pace.edu">it49412n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/Indeevara.jpeg" height="300" width="225"><br>Indeevara Tadikonda- Developer<br>(<a href="mailto:it49412n@pace.edu">it49412n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Images/NoelPortrait.jpg" height="300" width="225"><br>Noel Sam Routhu - FrontEnd Developer <br>(<a href="mailto:nr66642n@pace.edu">nr66642n@pace.edu</a>)</td>
   </tr>
