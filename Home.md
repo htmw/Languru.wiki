@@ -51,7 +51,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 
 ***
 # User Interface
-## Home Page
+
 <p align="" dir="auto">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/SignIn.png"><img src="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/SignIn.png" alt="signIn" width="150" style="max-width: 100%;"></a>
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/Home.jpg"><img src="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/Home.jpg" alt="home" width="150" style="max-width: 100%;"></a>
