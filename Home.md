@@ -82,7 +82,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 [View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/CS691%20-%20Radiant%20Team%20Technical%20paper_v2.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/CS691%20-%20Radiant%20Team%20Technical%20paper_v2.docx">Download Technical Paper as Word Document</a>
 
 ***
-# CS691- Spring 2033 Deliverables
+# CS691- Spring 2023 Deliverables
 ## Presentations (Sprint Review)
 
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=iA30ibegxXg) | [Download Deliverable 1 Presentation MP4 ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Presentation/Deliverable%201%20Presentation.mp4)
