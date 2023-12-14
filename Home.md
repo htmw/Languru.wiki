@@ -79,7 +79,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 [View API Documentation](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/LanguruAPI_%20Documentation.pdf) | [View API Documentation as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/LanguruAPI_%20Documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/LanguruAPI_%20Documentation.docx">Download API Documentation as Word Document</a>
 #### Languru Technical Paper
 
-[View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/CS691%20-%20Radiant%20Team%20Technical%20paper_v2.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/CS691%20-%20Radiant%20Team%20Technical%20paper_v2.docx">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/Radiant%20Team%20Technical%20Paper%20V3.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/CS691%20-%20Radiant%20Team%20Technical%20paper_v2.docx">Download Technical Paper as Word Document</a>
 
 ***
 # CS691- Spring 2023 Deliverables
@@ -148,7 +148,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 <br />6d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 #### Sprint 7 
-7. [Watch Deliverable 7 Presentation Video](https://youtu.be/zgXsDNY104k) | <a id="raw-url" href="">[Click here to download mp4 File]()</a>
+7. [Watch Deliverable 7 Presentation Video](https://youtu.be/zgXsDNY104k) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/CS692_Team5_Deliverable7.mp4">[Click here to download mp4 File]()</a>
 <br />7a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/CS692_Radiant_Deliverable7.pdf)
 <br />7b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/CS692_Radiant_Deliverable7.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 <br />7c. [Watch Demo](https://www.youtube.com/watch?v=vawznD5cBI4) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/Screen_Recording_20231213_220208_Expo%20Go.mp4">Click here to download mp4 File</a>
@@ -160,7 +160,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 
 2. [Sprint 6 Burndown Chart](https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Deliverable6_VelocityChart.jpg) and [Velocity Chart ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Deliverable6_BurndownChart-2.jpg)
 
-3. [Sprint 7 Burndown Chart](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/burndownChart.jpg) and [Velocity Chart ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/TeamVelocityChart.jpg)
+3. [Sprint 7 Burndown Chart](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/burndownChart.jpg) and [Velocity Chart ](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/TeamVelocityChart.jpg) || [Committed and Completed Ratio](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/CommittedAndCompletedRatio.jpg)
 
 
 
@@ -172,7 +172,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 3. [Sprint 7 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/Sprint7_Restropective.pdf)
 
 ### Final MVP
-[Watch Semester 2 - Languru MVP Final Demo]()
+[Watch Semester 2 - Languru MVP Final Demo](https://www.youtube.com/watch?v=vawznD5cBI4)
 
 ### Team Working Agreement
 
