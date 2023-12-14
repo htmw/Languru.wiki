@@ -148,11 +148,11 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 <br />6d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 #### Sprint 7 
-6. [Watch Deliverable 7 Presentation Video](https://youtu.be/zgXsDNY104k) | <a id="raw-url" href="">[Click here to download mp4 File]()</a>
+7. [Watch Deliverable 7 Presentation Video](https://youtu.be/zgXsDNY104k) | <a id="raw-url" href="">[Click here to download mp4 File]()</a>
 <br />7a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/CS692_Radiant_Deliverable7.pdf)
 <br />7b. <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/CS692_Radiant_Deliverable7.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
-<br />6c. [Watch Demo](https://www.youtube.com/watch?v=vawznD5cBI4) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/Screen_Recording_20231213_220208_Expo%20Go.mp4">Click here to download mp4 File(https://github.com/htmw/Languru/blob/main/documentation/Deliverable7.mp4)</a>
-<br />6d. [Source code](https://github.com/htmw/Languru/tree/main/src)
+<br />7c. [Watch Demo](https://www.youtube.com/watch?v=vawznD5cBI4) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/Screen_Recording_20231213_220208_Expo%20Go.mp4">Click here to download mp4 File</a>
+<br />7d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 ### Sprint Burndown Charts and Completed Tasks 
 
