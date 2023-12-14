@@ -148,7 +148,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 <br />6d. [Source code](https://github.com/htmw/Languru/tree/main/src)
 
 #### Sprint 7 
-6. [Watch Deliverable 7 Presentation Video]() | <a id="raw-url" href="">[Click here to download mp4 File]()</a>
+6. [Watch Deliverable 7 Presentation Video](https://youtu.be/zgXsDNY104k) | <a id="raw-url" href="">[Click here to download mp4 File]()</a>
 <br />7a. [View Deliverable 7 Presentation Slides as PDF]()
 <br />7b. <a id="raw-url" href="">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 <br />6c. [Watch Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
