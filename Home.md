@@ -169,7 +169,7 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
 
 1. [Sprint 5 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable5/Languru_RetrospectiveSprint5.jpg)
 2. [Sprint 6 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable6/Languru_Retrospective.jpg)
-3. [Sprint 7 Retrospective]()
+3. [Sprint 7 Retrospective](https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/Sprint7_Restropective.pdf)
 
 ### Final MVP
 [Watch Semester 2 - Languru MVP Final Demo]()
